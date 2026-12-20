@@ -58,7 +58,7 @@ Timeout requests are delayed for eight seconds and cancelled by the frontend aft
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/venkatasaimohit/PAYFLOW
 cd payment-gateway
 ```
 
@@ -102,6 +102,6 @@ This project is a payment gateway simulation for demonstration and educational p
 
 ## Deployment
 
-Live Application: ADD_VERCEL_URL
+Live Application: https://payflow-ohaq.vercel.app/
 
 GitHub Repository: https://github.com/venkatasaimohit/PAYFLOW
